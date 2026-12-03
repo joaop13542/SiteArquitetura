@@ -1,0 +1,16 @@
+SITE MONIQUE MARCELI — V24 | PROTÓTIPO
+
+PUBLICAÇÃO
+Extraia o ZIP. Copie index.html, config.js e as pastas assets, visita_quadros e visita_quadros_mobile para a raiz do repositório. O visita_casa.mp4 é o mesmo da V23, incluído para facilitar instalação completa. Preserve o README.md existente. Não copie a pasta externa como subpasta. GitHub Desktop: Fetch/Pull antes de copiar se houver mudanças remotas; Commit e Push origin após copiar. Não precisa apagar o repositório.
+
+WHATSAPP
+Por segurança, config.js vem com demoMode: true e whatsappNumber: "". O formulário gera uma prévia e permite copiar, mas não abre conversa com destinatário. Após confirmação do número oficial e autorização para ativar, preencha whatsappNumber com 55 + DDD + telefone (somente dígitos) e altere demoMode para false. O formulário abrirá uma conversa via wa.me com mensagem preenchida; o visitante confirma o envio dentro do WhatsApp. Não há backend nem armazenamento dos dados do formulário.
+
+ANTES DE LANÇAR OFICIALMENTE
+Confirmar marca, imagens de projetos, retrato, comparações, depoimentos, redes, endereço/região e número de WhatsApp. O vídeo enviado pelo usuário precisa ter autorização de publicação. As imagens de portfólio são exemplos conceituais, não obras da profissional. O site usa noindex,nofollow enquanto é uma demonstração (não é controle de acesso). Após aprovação, retire esse meta robots, revise a descrição/OG e configure o domínio oficial. A seção de depoimentos fica oculta até receber relatos reais e autorizados. Não foi confirmado um canal/vídeo de YouTube oficial, então foi substituído pelo acesso aos canais oficiais.
+
+VÍDEO
+20 segundos, 600 quadros de origem. 75 folhas WebP em cada pasta, 8 quadros por folha. Mobile/conexão econômica: 320 x 568 por quadro; desktop: 576 x 1024. Limite do scroll: 4x, centro 70%, laterais livres. A versão de celular reduz resolução para diminuir tráfego e uso de memória. Capítulos: 0s fachada, 4s entrada, 6s sala, 9,6s cozinha, 14,6s retorno à sala. Este vídeo não mostra piscina.
+
+VALIDAÇÃO
+Sintaxe JS, integridade das imagens, referências locais, IDs, âncoras e geração da URL WhatsApp testadas. O navegador do ambiente bloqueou a navegação local; teste de interface e desempenho em celulares reais permanece necessário. Nenhum contato foi acionado.
